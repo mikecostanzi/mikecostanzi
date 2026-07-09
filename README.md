@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-I am a student of computer and automation engineering
+I'm a student of computer and automation engineering
 
 
 ## 🌐 Socials:
